@@ -1,0 +1,5 @@
+{
+  "name": "Q.LONG Tạo Nhất Quán Nhân Vật",
+  "description": "Một ứng dụng giúp người dùng tạo các câu lệnh chi tiết để tạo hình ảnh các nhân vật nhất quán trong các bối cảnh và phong cách khác nhau bằng Gemini API.",
+  "requestFramePermissions": []
+}
